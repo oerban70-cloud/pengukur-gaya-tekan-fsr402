@@ -7,7 +7,7 @@ dalam gram dan Newton — lengkap dengan bar gaya dan LED yang menyala
 saat tekanan melewati 200 gram.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://www.youtube.com/shorts/MNHXiepVUII
 
 ## Komponen
 
